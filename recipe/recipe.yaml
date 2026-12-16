@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.2"
+  version: "0.2.3"
 
 package:
   name: spey-pyhf
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/spey-pyhf/spey_pyhf-${{ version }}.tar.gz
-  sha256: 43f44bcc7bb045b74c9b40d914d30f38f29c160e580d50c4aa7148916f23c97f
+  sha256: 388ddc61e7ba0415701c05edc76615970c3de7b5de893957ee2957e78f6d5e66
 
 build:
   number: 0
